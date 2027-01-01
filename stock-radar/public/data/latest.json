@@ -1,11 +1,171 @@
 {
-  "generatedAt": "2026-12-31T16:39:40.062Z",
+  "generatedAt": "2027-01-01T16:54:48.657Z",
   "quadrant": {
     "cn": "stagflation",
     "us": "overheat",
     "note": "A股: PMI 49.2<50 增长收缩、PPI 3.5>0 通胀抬头 → 滞胀（超配现金）；美股: PMI 55.6≥50 增长扩张、PPI 5.5>0 通胀抬头 → 过热（超配商品）"
   },
   "topBull": [
+    {
+      "quote": {
+        "symbol": "002063",
+        "name": "远光软件",
+        "market": "CN",
+        "price": 5.53,
+        "changePct": 5.53,
+        "volume": 705447,
+        "turnoverRate": 3.99,
+        "ma5": 5.282,
+        "ma20": 5.226,
+        "ma60": 5.186,
+        "volumeMa5": 310313,
+        "rsi14": 67.03,
+        "northboundInflow": null,
+        "theme": "self_control"
+      },
+      "bullScore": 29.53,
+      "bearScore": -29.53,
+      "breakdown": {
+        "momentum": 24.53,
+        "volume": 15,
+        "theme": -2,
+        "quadrant": -8,
+        "flow": 0,
+        "overbought": 0
+      },
+      "reasons": [
+        "多头排列，站上关键均线",
+        "明显放量，资金关注"
+      ]
+    },
+    {
+      "quote": {
+        "symbol": "688128",
+        "name": "中国电研",
+        "market": "CN",
+        "price": 23.55,
+        "changePct": 3.33,
+        "volume": 2887810,
+        "turnoverRate": 0.71,
+        "ma5": 23.126,
+        "ma20": 22.895,
+        "ma60": 22.226,
+        "volumeMa5": 1164746,
+        "rsi14": 65.5,
+        "northboundInflow": null,
+        "theme": "other"
+      },
+      "bullScore": 29.33,
+      "bearScore": -29.33,
+      "breakdown": {
+        "momentum": 22.33,
+        "volume": 15,
+        "theme": 0,
+        "quadrant": -8,
+        "flow": 0,
+        "overbought": 0
+      },
+      "reasons": [
+        "多头排列，站上关键均线",
+        "明显放量，资金关注"
+      ]
+    },
+    {
+      "quote": {
+        "symbol": "688586",
+        "name": "江航装备",
+        "market": "CN",
+        "price": 10.87,
+        "changePct": 3.23,
+        "volume": 6498026,
+        "turnoverRate": 0.82,
+        "ma5": 10.822,
+        "ma20": 10.641,
+        "ma60": 10.865,
+        "volumeMa5": 1349992,
+        "rsi14": 58.27,
+        "northboundInflow": null,
+        "theme": "other"
+      },
+      "bullScore": 29.23,
+      "bearScore": -29.23,
+      "breakdown": {
+        "momentum": 22.23,
+        "volume": 15,
+        "theme": 0,
+        "quadrant": -8,
+        "flow": 0,
+        "overbought": 0
+      },
+      "reasons": [
+        "多头排列，站上关键均线",
+        "明显放量，资金关注"
+      ]
+    },
+    {
+      "quote": {
+        "symbol": "688285",
+        "name": "高铁电气",
+        "market": "CN",
+        "price": 6.95,
+        "changePct": 3.12,
+        "volume": 3020958,
+        "turnoverRate": 0.8,
+        "ma5": 6.758,
+        "ma20": 6.694,
+        "ma60": 6.835,
+        "volumeMa5": 1218059,
+        "rsi14": 57.25,
+        "northboundInflow": null,
+        "theme": "other"
+      },
+      "bullScore": 29.12,
+      "bearScore": -29.12,
+      "breakdown": {
+        "momentum": 22.12,
+        "volume": 15,
+        "theme": 0,
+        "quadrant": -8,
+        "flow": 0,
+        "overbought": 0
+      },
+      "reasons": [
+        "多头排列，站上关键均线",
+        "明显放量，资金关注"
+      ]
+    },
+    {
+      "quote": {
+        "symbol": "688459",
+        "name": "哈铁科技",
+        "market": "CN",
+        "price": 8.08,
+        "changePct": 3.06,
+        "volume": 2119149,
+        "turnoverRate": 0.44,
+        "ma5": 7.844,
+        "ma20": 7.68,
+        "ma60": 7.729,
+        "volumeMa5": 433708,
+        "rsi14": 67.69,
+        "northboundInflow": null,
+        "theme": "other"
+      },
+      "bullScore": 29.06,
+      "bearScore": -29.06,
+      "breakdown": {
+        "momentum": 22.06,
+        "volume": 15,
+        "theme": 0,
+        "quadrant": -8,
+        "flow": 0,
+        "overbought": 0
+      },
+      "reasons": [
+        "多头排列，站上关键均线",
+        "明显放量，资金关注"
+      ]
+    },
     {
       "quote": {
         "symbol": "601158",
@@ -15,19 +175,19 @@
         "changePct": -0.24,
         "volume": 154073,
         "turnoverRate": 0.32,
-        "ma5": 4.138,
-        "ma20": 4.109,
-        "ma60": 4.102,
-        "volumeMa5": 83024,
-        "rsi14": 59.37,
+        "ma5": 4.136,
+        "ma20": 4.114,
+        "ma60": 4.103,
+        "volumeMa5": 99624,
+        "rsi14": 48,
         "northboundInflow": null,
         "theme": "utility"
       },
-      "bullScore": 33.6,
-      "bearScore": -33.6,
+      "bullScore": 28.96,
+      "bearScore": -28.96,
       "breakdown": {
         "momentum": 18.76,
-        "volume": 12.836468972827134,
+        "volume": 8.198175138520838,
         "theme": 10,
         "quadrant": -8,
         "flow": 0,
@@ -41,25 +201,25 @@
     },
     {
       "quote": {
-        "symbol": "600983",
-        "name": "惠而浦",
+        "symbol": "688518",
+        "name": "联赢激光",
         "market": "CN",
-        "price": 10.68,
-        "changePct": 8.54,
-        "volume": 150544,
-        "turnoverRate": 1.96,
-        "ma5": 10.09,
-        "ma20": 9.689,
-        "ma60": 8.488,
-        "volumeMa5": 65114,
-        "rsi14": 66.09,
+        "price": 22.31,
+        "changePct": 2.95,
+        "volume": 13837315,
+        "turnoverRate": 4.05,
+        "ma5": 22.144,
+        "ma20": 21.296,
+        "ma60": 20.351,
+        "volumeMa5": 2884867,
+        "rsi14": 66.73,
         "northboundInflow": null,
         "theme": "other"
       },
-      "bullScore": 32,
-      "bearScore": -32,
+      "bullScore": 28.95,
+      "bearScore": -28.95,
       "breakdown": {
-        "momentum": 25,
+        "momentum": 21.95,
         "volume": 15,
         "theme": 0,
         "quadrant": -8,
@@ -73,25 +233,25 @@
     },
     {
       "quote": {
-        "symbol": "688060",
-        "name": "云涌科技",
+        "symbol": "688690",
+        "name": "纳微科技",
         "market": "CN",
-        "price": 40.6,
-        "changePct": 6.84,
-        "volume": 4585276,
-        "turnoverRate": 7.62,
-        "ma5": 35.55,
-        "ma20": 33.404,
-        "ma60": 32.682,
-        "volumeMa5": 931928,
-        "rsi14": 69.46,
+        "price": 42.28,
+        "changePct": 2.9,
+        "volume": 5708597,
+        "turnoverRate": 1.41,
+        "ma5": 41.42,
+        "ma20": 39.921,
+        "ma60": 38.516,
+        "volumeMa5": 1192471,
+        "rsi14": 68.08,
         "northboundInflow": null,
         "theme": "other"
       },
-      "bullScore": 32,
-      "bearScore": -32,
+      "bullScore": 28.9,
+      "bearScore": -28.9,
       "breakdown": {
-        "momentum": 25,
+        "momentum": 21.9,
         "volume": 15,
         "theme": 0,
         "quadrant": -8,
@@ -105,25 +265,25 @@
     },
     {
       "quote": {
-        "symbol": "688208",
-        "name": "道通科技",
+        "symbol": "688036",
+        "name": "传音控股",
         "market": "CN",
-        "price": 20.66,
-        "changePct": 7.21,
-        "volume": 11879377,
-        "turnoverRate": 1.77,
-        "ma5": 19.616,
-        "ma20": 19.188,
-        "ma60": 20.586,
-        "volumeMa5": 2416759,
-        "rsi14": 69.33,
+        "price": 60.12,
+        "changePct": 2.73,
+        "volume": 8642380,
+        "turnoverRate": 0.75,
+        "ma5": 58.948,
+        "ma20": 58.423,
+        "ma60": 58.241,
+        "volumeMa5": 3502572,
+        "rsi14": 64.84,
         "northboundInflow": null,
         "theme": "other"
       },
-      "bullScore": 32,
-      "bearScore": -32,
+      "bullScore": 28.73,
+      "bearScore": -28.73,
       "breakdown": {
-        "momentum": 25,
+        "momentum": 21.73,
         "volume": 15,
         "theme": 0,
         "quadrant": -8,
@@ -137,185 +297,25 @@
     },
     {
       "quote": {
-        "symbol": "688371",
-        "name": "菲沃泰",
+        "symbol": "688334",
+        "name": "西高院",
         "market": "CN",
-        "price": 21.8,
-        "changePct": 9.38,
-        "volume": 15296679,
-        "turnoverRate": 4.56,
-        "ma5": 21.352,
-        "ma20": 20.962,
-        "ma60": 19.13,
-        "volumeMa5": 3165092,
-        "rsi14": 55.68,
+        "price": 19.59,
+        "changePct": 1.98,
+        "volume": 2496382,
+        "turnoverRate": 0.79,
+        "ma5": 19.31,
+        "ma20": 18.972,
+        "ma60": 18.364,
+        "volumeMa5": 1007945,
+        "rsi14": 62.56,
         "northboundInflow": null,
         "theme": "other"
       },
-      "bullScore": 32,
-      "bearScore": -32,
+      "bullScore": 27.98,
+      "bearScore": -27.98,
       "breakdown": {
-        "momentum": 25,
-        "volume": 15,
-        "theme": 0,
-        "quadrant": -8,
-        "flow": 0,
-        "overbought": 0
-      },
-      "reasons": [
-        "多头排列，站上关键均线",
-        "明显放量，资金关注"
-      ]
-    },
-    {
-      "quote": {
-        "symbol": "688377",
-        "name": "迪威尔",
-        "market": "CN",
-        "price": 14.85,
-        "changePct": 8.16,
-        "volume": 4267379,
-        "turnoverRate": 1.83,
-        "ma5": 13.998,
-        "ma20": 13.438,
-        "ma60": 14.101,
-        "volumeMa5": 874935,
-        "rsi14": 64.39,
-        "northboundInflow": null,
-        "theme": "other"
-      },
-      "bullScore": 32,
-      "bearScore": -32,
-      "breakdown": {
-        "momentum": 25,
-        "volume": 15,
-        "theme": 0,
-        "quadrant": -8,
-        "flow": 0,
-        "overbought": 0
-      },
-      "reasons": [
-        "多头排列，站上关键均线",
-        "明显放量，资金关注"
-      ]
-    },
-    {
-      "quote": {
-        "symbol": "688638",
-        "name": "誉辰智能",
-        "market": "CN",
-        "price": 32.87,
-        "changePct": 8.59,
-        "volume": 2061312,
-        "turnoverRate": 7.79,
-        "ma5": 29.222,
-        "ma20": 29.066,
-        "ma60": 29.572,
-        "volumeMa5": 12112,
-        "rsi14": 67.76,
-        "northboundInflow": null,
-        "theme": "other"
-      },
-      "bullScore": 32,
-      "bearScore": -32,
-      "breakdown": {
-        "momentum": 25,
-        "volume": 15,
-        "theme": 0,
-        "quadrant": -8,
-        "flow": 0,
-        "overbought": 0
-      },
-      "reasons": [
-        "多头排列，站上关键均线",
-        "明显放量，资金关注"
-      ]
-    },
-    {
-      "quote": {
-        "symbol": "688695",
-        "name": "中创股份",
-        "market": "CN",
-        "price": 19.94,
-        "changePct": 8.9,
-        "volume": 4091278,
-        "turnoverRate": 7.66,
-        "ma5": 18.056,
-        "ma20": 17.797,
-        "ma60": 17.927,
-        "volumeMa5": 27315,
-        "rsi14": 62.4,
-        "northboundInflow": null,
-        "theme": "other"
-      },
-      "bullScore": 32,
-      "bearScore": -32,
-      "breakdown": {
-        "momentum": 25,
-        "volume": 15,
-        "theme": 0,
-        "quadrant": -8,
-        "flow": 0,
-        "overbought": 0
-      },
-      "reasons": [
-        "多头排列，站上关键均线",
-        "明显放量，资金关注"
-      ]
-    },
-    {
-      "quote": {
-        "symbol": "688777",
-        "name": "中控技术",
-        "market": "CN",
-        "price": 68.02,
-        "changePct": 16.02,
-        "volume": 35223374,
-        "turnoverRate": 4.47,
-        "ma5": 60.866,
-        "ma20": 59.937,
-        "ma60": 64.169,
-        "volumeMa5": 17206753,
-        "rsi14": 64.45,
-        "northboundInflow": null,
-        "theme": "other"
-      },
-      "bullScore": 32,
-      "bearScore": -32,
-      "breakdown": {
-        "momentum": 25,
-        "volume": 15,
-        "theme": 0,
-        "quadrant": -8,
-        "flow": 0,
-        "overbought": 0
-      },
-      "reasons": [
-        "多头排列，站上关键均线",
-        "明显放量，资金关注"
-      ]
-    },
-    {
-      "quote": {
-        "symbol": "000729",
-        "name": "燕京啤酒",
-        "market": "CN",
-        "price": 13.64,
-        "changePct": 8,
-        "volume": 714546,
-        "turnoverRate": 2.85,
-        "ma5": 12.826,
-        "ma20": 12.663,
-        "ma60": 11.841,
-        "volumeMa5": 292839,
-        "rsi14": 62.5,
-        "northboundInflow": null,
-        "theme": "other"
-      },
-      "bullScore": 32,
-      "bearScore": -32,
-      "breakdown": {
-        "momentum": 25,
+        "momentum": 20.98,
         "volume": 15,
         "theme": 0,
         "quadrant": -8,
@@ -331,30 +331,30 @@
   "topBear": [
     {
       "quote": {
-        "symbol": "002501",
-        "name": "*ST利源",
+        "symbol": "688066",
+        "name": "*ST航图",
         "market": "CN",
-        "price": 0.5,
-        "changePct": -10.71,
-        "volume": 19382,
-        "turnoverRate": 0.05,
-        "ma5": 0.628,
-        "ma20": 0.827,
-        "ma60": 0.987,
-        "volumeMa5": 467696,
-        "rsi14": 28.74,
+        "price": 0.96,
+        "changePct": 0,
+        "volume": 0,
+        "turnoverRate": 0,
+        "ma5": 0.87,
+        "ma20": 1.343,
+        "ma60": 4.361,
+        "volumeMa5": 22707334,
+        "rsi14": 30.99,
         "northboundInflow": null,
         "theme": "other"
       },
-      "bullScore": -46.12,
-      "bearScore": 47.38,
+      "bullScore": -42,
+      "bearScore": 42,
       "breakdown": {
-        "momentum": -25,
-        "volume": -14.378378262803189,
+        "momentum": -19,
+        "volume": -15,
         "theme": 0,
         "quadrant": -8,
         "flow": 0,
-        "overbought": 1.2600000000000016
+        "overbought": 0
       },
       "reasons": [
         "跌破均线，趋势走弱"
@@ -362,158 +362,30 @@
     },
     {
       "quote": {
-        "symbol": "603778",
-        "name": "ST国晟",
+        "symbol": "000679",
+        "name": "大连友谊",
         "market": "CN",
-        "price": 1.4,
-        "changePct": -9.68,
-        "volume": 85931,
-        "turnoverRate": 1.34,
-        "ma5": 1.59,
-        "ma20": 2.906,
-        "ma60": 5.474,
-        "volumeMa5": 636663,
-        "rsi14": 5.49,
+        "price": 5.01,
+        "changePct": 0,
+        "volume": 0,
+        "turnoverRate": 0,
+        "ma5": 5.168,
+        "ma20": 5.295,
+        "ma60": 5.647,
+        "volumeMa5": 39510,
+        "rsi14": 38.01,
         "northboundInflow": null,
         "theme": "other"
       },
-      "bullScore": -30.98,
-      "bearScore": 45.98,
+      "bullScore": -42,
+      "bearScore": 42,
       "breakdown": {
-        "momentum": -25,
-        "volume": -12.975435984186296,
+        "momentum": -19,
+        "volume": -15,
         "theme": 0,
         "quadrant": -8,
         "flow": 0,
-        "overbought": 15
-      },
-      "reasons": [
-        "跌破均线，趋势走弱",
-        "RSI 超卖，存在反弹可能"
-      ]
-    },
-    {
-      "quote": {
-        "symbol": "002630",
-        "name": "*ST华西",
-        "market": "CN",
-        "price": 0.32,
-        "changePct": -8.57,
-        "volume": 16832,
-        "turnoverRate": 0.16,
-        "ma5": 0.392,
-        "ma20": 0.816,
-        "ma60": 1.267,
-        "volumeMa5": 121506,
-        "rsi14": 0,
-        "northboundInflow": null,
-        "theme": "other"
-      },
-      "bullScore": -30.92,
-      "bearScore": 45.92,
-      "breakdown": {
-        "momentum": -25,
-        "volume": -12.922077922077923,
-        "theme": 0,
-        "quadrant": -8,
-        "flow": 0,
-        "overbought": 15
-      },
-      "reasons": [
-        "跌破均线，趋势走弱",
-        "RSI 超卖，存在反弹可能"
-      ]
-    },
-    {
-      "quote": {
-        "symbol": "603863",
-        "name": "松炀资源",
-        "market": "CN",
-        "price": 7.64,
-        "changePct": -10.01,
-        "volume": 4963,
-        "turnoverRate": 0.24,
-        "ma5": 8.888,
-        "ma20": 9.697,
-        "ma60": 10.949,
-        "volumeMa5": 29702,
-        "rsi14": 20.05,
-        "northboundInflow": null,
-        "theme": "other"
-      },
-      "bullScore": -35.54,
-      "bearScore": 45.49,
-      "breakdown": {
-        "momentum": -25,
-        "volume": -12.493603124368729,
-        "theme": 0,
-        "quadrant": -8,
-        "flow": 0,
-        "overbought": 9.95
-      },
-      "reasons": [
-        "跌破均线，趋势走弱",
-        "RSI 超卖，存在反弹可能"
-      ]
-    },
-    {
-      "quote": {
-        "symbol": "600325",
-        "name": "华发股份",
-        "market": "CN",
-        "price": 0.89,
-        "changePct": -10.1,
-        "volume": 300564,
-        "turnoverRate": 1.09,
-        "ma5": 1.088,
-        "ma20": 1.335,
-        "ma60": 1.507,
-        "volumeMa5": 1491753,
-        "rsi14": 6.15,
-        "northboundInflow": null,
-        "theme": "other"
-      },
-      "bullScore": -29.98,
-      "bearScore": 44.98,
-      "breakdown": {
-        "momentum": -25,
-        "volume": -11.977743634502495,
-        "theme": 0,
-        "quadrant": -8,
-        "flow": 0,
-        "overbought": 15
-      },
-      "reasons": [
-        "跌破均线，趋势走弱",
-        "RSI 超卖，存在反弹可能"
-      ]
-    },
-    {
-      "quote": {
-        "symbol": "301030",
-        "name": "*ST仕净",
-        "market": "CN",
-        "price": 1.54,
-        "changePct": -19.79,
-        "volume": 34446,
-        "turnoverRate": 1.7,
-        "ma5": 2.256,
-        "ma20": 2.772,
-        "ma60": 3.447,
-        "volumeMa5": 170680,
-        "rsi14": 25.67,
-        "northboundInflow": null,
-        "theme": "other"
-      },
-      "bullScore": -40.64,
-      "bearScore": 44.97,
-      "breakdown": {
-        "momentum": -25,
-        "volume": -11.97275603468479,
-        "theme": 0,
-        "quadrant": -8,
-        "flow": 0,
-        "overbought": 4.329999999999998
+        "overbought": 0
       },
       "reasons": [
         "跌破均线，趋势走弱"
@@ -521,133 +393,262 @@
     },
     {
       "quote": {
-        "symbol": "600606",
-        "name": "绿地控股",
+        "symbol": "920300",
+        "name": "辰光医疗",
         "market": "CN",
-        "price": 0.54,
-        "changePct": -10,
-        "volume": 557407,
-        "turnoverRate": 0.4,
-        "ma5": 0.674,
-        "ma20": 0.95,
-        "ma60": 1.146,
-        "volumeMa5": 2256758,
-        "rsi14": 11.84,
+        "price": 7.5,
+        "changePct": 2.32,
+        "volume": 3856,
+        "turnoverRate": 0.58,
+        "ma5": 7.464,
+        "ma20": 8.099,
+        "ma60": 8.523,
+        "volumeMa5": 7526,
+        "rsi14": 26.04,
         "northboundInflow": null,
-        "theme": "other"
+        "theme": "biotech"
       },
-      "bullScore": -29.3,
-      "bearScore": 44.3,
+      "bullScore": -36.03,
+      "bearScore": 39.99,
       "breakdown": {
-        "momentum": -25,
-        "volume": -11.295081262589962,
-        "theme": 0,
+        "momentum": -16.68,
+        "volume": -7.314642572415625,
+        "theme": -8,
+        "quadrant": -8,
+        "flow": 0,
+        "overbought": 3.960000000000001
+      },
+      "reasons": [
+        "跌破均线，趋势走弱",
+        "所处赛道在当前象限逆风"
+      ]
+    },
+    {
+      "quote": {
+        "symbol": "600721",
+        "name": "百花医药",
+        "market": "CN",
+        "price": 7.63,
+        "changePct": -2.55,
+        "volume": 723706,
+        "turnoverRate": 18.82,
+        "ma5": 8.072,
+        "ma20": 8.261,
+        "ma60": 9.102,
+        "volumeMa5": 763663,
+        "rsi14": 39.14,
+        "northboundInflow": null,
+        "theme": "biotech"
+      },
+      "bullScore": -38.33,
+      "bearScore": 38.33,
+      "breakdown": {
+        "momentum": -21.55,
+        "volume": -0.784842266811408,
+        "theme": -8,
+        "quadrant": -8,
+        "flow": 0,
+        "overbought": 0
+      },
+      "reasons": [
+        "跌破均线，趋势走弱",
+        "所处赛道在当前象限逆风"
+      ]
+    },
+    {
+      "quote": {
+        "symbol": "603301",
+        "name": "振德医疗",
+        "market": "CN",
+        "price": 79.88,
+        "changePct": 0.04,
+        "volume": 8048,
+        "turnoverRate": 0.3,
+        "ma5": 78.8,
+        "ma20": 80.834,
+        "ma60": 80.897,
+        "volumeMa5": 10285,
+        "rsi14": 43.29,
+        "northboundInflow": null,
+        "theme": "biotech"
+      },
+      "bullScore": -38.22,
+      "bearScore": 38.22,
+      "breakdown": {
+        "momentum": -18.96,
+        "volume": -3.262518230432669,
+        "theme": -8,
+        "quadrant": -8,
+        "flow": 0,
+        "overbought": 0
+      },
+      "reasons": [
+        "跌破均线，趋势走弱",
+        "所处赛道在当前象限逆风"
+      ]
+    },
+    {
+      "quote": {
+        "symbol": "920266",
+        "name": "生物谷",
+        "market": "CN",
+        "price": 5.3,
+        "changePct": 0.57,
+        "volume": 5043,
+        "turnoverRate": 0.43,
+        "ma5": 5.35,
+        "ma20": 5.69,
+        "ma60": 6.204,
+        "volumeMa5": 6528,
+        "rsi14": 20,
+        "northboundInflow": null,
+        "theme": "biotech"
+      },
+      "bullScore": -27.84,
+      "bearScore": 37.84,
+      "breakdown": {
+        "momentum": -18.43,
+        "volume": -3.412224264705883,
+        "theme": -8,
+        "quadrant": -8,
+        "flow": 0,
+        "overbought": 10
+      },
+      "reasons": [
+        "跌破均线，趋势走弱",
+        "所处赛道在当前象限逆风",
+        "RSI 超卖，存在反弹可能"
+      ]
+    },
+    {
+      "quote": {
+        "symbol": "605378",
+        "name": "野马电池",
+        "market": "CN",
+        "price": 14.74,
+        "changePct": -3.79,
+        "volume": 113879,
+        "turnoverRate": 4.36,
+        "ma5": 14.972,
+        "ma20": 16.22,
+        "ma60": 15.416,
+        "volumeMa5": 140863,
+        "rsi14": 41.24,
+        "northboundInflow": null,
+        "theme": "green_power"
+      },
+      "bullScore": -37.66,
+      "bearScore": 37.66,
+      "breakdown": {
+        "momentum": -22.79,
+        "volume": -2.873430212333971,
+        "theme": -4,
+        "quadrant": -8,
+        "flow": 0,
+        "overbought": 0
+      },
+      "reasons": [
+        "跌破均线，趋势走弱"
+      ]
+    },
+    {
+      "quote": {
+        "symbol": "301301",
+        "name": "川宁生物",
+        "market": "CN",
+        "price": 7,
+        "changePct": -0.14,
+        "volume": 82128,
+        "turnoverRate": 0.37,
+        "ma5": 6.904,
+        "ma20": 7.118,
+        "ma60": 7.51,
+        "volumeMa5": 98727,
+        "rsi14": 37.17,
+        "northboundInflow": null,
+        "theme": "biotech"
+      },
+      "bullScore": -37.66,
+      "bearScore": 37.66,
+      "breakdown": {
+        "momentum": -19.14,
+        "volume": -2.5219544805372394,
+        "theme": -8,
+        "quadrant": -8,
+        "flow": 0,
+        "overbought": 0
+      },
+      "reasons": [
+        "跌破均线，趋势走弱",
+        "所处赛道在当前象限逆风"
+      ]
+    },
+    {
+      "quote": {
+        "symbol": "920982",
+        "name": "锦波生物",
+        "market": "CN",
+        "price": 104.5,
+        "changePct": 0.63,
+        "volume": 5321,
+        "turnoverRate": 0.96,
+        "ma5": 105.216,
+        "ma20": 116.877,
+        "ma60": 129.23,
+        "volumeMa5": 6788,
+        "rsi14": 9.93,
+        "northboundInflow": null,
+        "theme": "biotech"
+      },
+      "bullScore": -22.61,
+      "bearScore": 37.61,
+      "breakdown": {
+        "momentum": -18.37,
+        "volume": -3.241750147318798,
+        "theme": -8,
         "quadrant": -8,
         "flow": 0,
         "overbought": 15
       },
       "reasons": [
         "跌破均线，趋势走弱",
+        "所处赛道在当前象限逆风",
         "RSI 超卖，存在反弹可能"
       ]
     },
     {
       "quote": {
-        "symbol": "000980",
-        "name": "众泰汽车",
+        "symbol": "300138",
+        "name": "晨光生物",
         "market": "CN",
-        "price": 0.85,
-        "changePct": -9.57,
-        "volume": 339231,
-        "turnoverRate": 0.67,
-        "ma5": 1.054,
-        "ma20": 1.336,
-        "ma60": 1.557,
-        "volumeMa5": 1313195,
-        "rsi14": 15.12,
+        "price": 12.24,
+        "changePct": 0.99,
+        "volume": 26986,
+        "turnoverRate": 0.68,
+        "ma5": 12.274,
+        "ma20": 12.457,
+        "ma60": 12.353,
+        "volumeMa5": 35244,
+        "rsi14": 41.82,
         "northboundInflow": null,
-        "theme": "other"
+        "theme": "biotech"
       },
-      "bullScore": -29.25,
-      "bearScore": 44.13,
+      "bullScore": -37.52,
+      "bearScore": 37.52,
       "breakdown": {
-        "momentum": -25,
-        "volume": -11.125126123690693,
-        "theme": 0,
+        "momentum": -18.01,
+        "volume": -3.5146407899216885,
+        "theme": -8,
         "quadrant": -8,
         "flow": 0,
-        "overbought": 14.88
+        "overbought": 0
       },
       "reasons": [
         "跌破均线，趋势走弱",
-        "RSI 超卖，存在反弹可能"
-      ]
-    },
-    {
-      "quote": {
-        "symbol": "002596",
-        "name": "海南瑞泽",
-        "market": "CN",
-        "price": 1.65,
-        "changePct": -9.84,
-        "volume": 73065,
-        "turnoverRate": 0.64,
-        "ma5": 1.918,
-        "ma20": 2.449,
-        "ma60": 2.85,
-        "volumeMa5": 249590,
-        "rsi14": 6.35,
-        "northboundInflow": null,
-        "theme": "other"
-      },
-      "bullScore": -28.61,
-      "bearScore": 43.61,
-      "breakdown": {
-        "momentum": -25,
-        "volume": -10.60889859369366,
-        "theme": 0,
-        "quadrant": -8,
-        "flow": 0,
-        "overbought": 15
-      },
-      "reasons": [
-        "跌破均线，趋势走弱",
-        "RSI 超卖，存在反弹可能"
-      ]
-    },
-    {
-      "quote": {
-        "symbol": "300430",
-        "name": "*ST益通",
-        "market": "CN",
-        "price": 1.41,
-        "changePct": -19.89,
-        "volume": 23398,
-        "turnoverRate": 0.9,
-        "ma5": 1.912,
-        "ma20": 2.527,
-        "ma60": 3.157,
-        "volumeMa5": 67751,
-        "rsi14": 14.22,
-        "northboundInflow": null,
-        "theme": "other"
-      },
-      "bullScore": -27.82,
-      "bearScore": 42.82,
-      "breakdown": {
-        "momentum": -25,
-        "volume": -9.8197074581925,
-        "theme": 0,
-        "quadrant": -8,
-        "flow": 0,
-        "overbought": 15
-      },
-      "reasons": [
-        "跌破均线，趋势走弱",
-        "RSI 超卖，存在反弹可能"
+        "所处赛道在当前象限逆风"
       ]
     }
   ],
-  "commentary": "## 今日多空点评\n\n多头阵营技术信号整齐但**高度同质**——10只个股中9只评分相同（32/-32），系量能驱动的短线共振，非基本面分化，持续性存疑。唯有**重庆水务**以33.6领衔且归属\"电力公用\"，与A股滞胀象限偏好防御性现金流资产高度契合，是名单中最具象限逻辑支撑的标的。\n\n**两个值得关注的方向：**\n1. **公用事业（水务/电力）**：滞胀期抗通胀、稳现金流属性突出，重庆水务是当前象限验证信号。\n2. **工业自动化/智能制造（中控技术、誉辰智能）**：对应朱格拉周期AI算力capex主线，属于跨周期布局方向，但需等待基钦库存周期回暖确认。\n\n**核心风险点：**\n空头名单地产股（华发、绿地）RSI超卖反弹信号叠加政策预期，若地产刺激政策突然落地，可能触发空头踩踏，同时带动多头板块资金分流。\n\n---\n⚠️ 不构成投资建议，盈亏自负。",
+  "commentary": "A股处滞胀象限,资金呈现明显避险+主题轮动特征。多头聚焦两条主线:一是**自主可控/硬科技**(远光软件、高铁电气等科创板标的),受政策预期与国产替代逻辑支撑,量价齐升;二是**公用事业防御**(重庆水务),符合滞胀超配现金、防御为先的配置逻辑。\n\n空头集中在**生物科技板块**(占看跌榜6席),在滞胀环境下成长股估值承压叠加需求疲弱,趋势破位明显。虽部分标的RSI超卖存在技术反弹可能,但赛道逆风未解。\n\n**风险点**:当前A股处滞胀末期,若政策转向或社融企稳,需警惕防御资产获利了结与周期股补涨的风格切换风险;科创板标的短期涨幅较大,需关注情绪退潮后的回撤。\n\n*不构成投资建议,盈亏自负。*",
   "disclaimer": "本榜单为量化打分的线索性输出,不构成投资建议,实盘决策与盈亏自负。"
 }
